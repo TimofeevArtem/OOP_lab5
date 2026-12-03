@@ -12,7 +12,7 @@ public:
     void setRight(std::unique_ptr<Node> right) noexcept;
 
 private:
-    std::shared_ptr<Product> product_;
     std::unique_ptr<Node> left_;
     std::unique_ptr<Node> right_;
+    std::shared_ptr<Product> product_;
 };

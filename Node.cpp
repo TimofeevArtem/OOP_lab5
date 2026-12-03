@@ -9,11 +9,11 @@ std::shared_ptr<Product> Node::getProduct() const noexcept{
     return product_;
 }
 
-Node* Node::getLeft() const noexcept{
+Node* Node::getLeft() const noexcept {
     return left_.get();
 }
 
-Node* Node::getRight() const noexcept{
+Node* Node::getRight() const noexcept {
     return right_.get();
 }
 
