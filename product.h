@@ -18,7 +18,6 @@ public:
     double getPrice() const noexcept;
 
     int operator<(const Product& product) const noexcept;
-    int operator>(const Product& product) const noexcept;
     int operator==(const Product& product) const noexcept;
 
 private:

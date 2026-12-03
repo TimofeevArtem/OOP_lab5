@@ -10,7 +10,7 @@ Product::Product(){
     category_[0] = '\0';
     price_ = 0;
 
-    count++;
+    count_++;
 }
 
 Product::Product(const char* title, const char* category, double price){
@@ -29,7 +29,7 @@ Product::Product(const char* title, const char* category, double price){
     std::strcpy(category_.get(), category);
     price_ = price;
 
-    count++;
+    count_++;
 }
 
 Product::Product(const Product& product){
@@ -40,7 +40,7 @@ Product::Product(const Product& product){
     std::strcpy(category_.get(), product.getCategory());
     price_ = product.price_;
 
-    count++;
+    count_++;
 }
 
 Product::Product(Product&& product) noexcept{
@@ -48,7 +48,7 @@ Product::Product(Product&& product) noexcept{
     category_ = std::move(product.category_);
     price_ = product.price_;
 
-    count++;
+    count_++;
 }
 
 Product& Product::operator=(const Product& product){
@@ -82,11 +82,11 @@ Product& Product::operator=(Product&& product) noexcept{
 }
 
 Product::~Product(){
-    --count;
+    --count_;
 }
 
-static std::size_t Product::getCount() noexcept{
-    return count;
+static std::size_t Product::getcount() noexcept{
+    return count_;
 }
 
 const char* Product::getTitle() const noexcept{

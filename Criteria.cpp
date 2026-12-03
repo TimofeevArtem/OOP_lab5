@@ -11,13 +11,6 @@ int PriceCriterion::check(const Product& product) const{
     return product.getPrice() < maxPrice_;
 }
 
-CategoryCriterion::CategoryCriterion(){
-}
-
-int CategoryCriterion::check(const Product& product) const{
-    return std::strcmp(product.getCategory(), "car") == 0;
-}
-
 AllCriterion::AllCriterion(){
 }
 
