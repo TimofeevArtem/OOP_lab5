@@ -14,6 +14,6 @@ int PriceCriterion::check(const Product& product) const{
 AllCriterion::AllCriterion(){
 }
 
-int AllCriterion::check(const Product& product) const{
-    return true;
+int AllCriterion::check(const Product&) const {
+    return 1;
 }
